@@ -12,6 +12,7 @@ A compact Deep Convolutional GAN project that learns the CelebA face distributio
 - End-to-end notebook workflow: data download, preprocessing, training, evaluation, and inference.
 - Trained generator and discriminator checkpoints included.
 - Visual outputs included: training curves, real-vs-fake comparison, and generated face grids.
+- Demonstrates core deep learning concepts like adversarial training, convolutional feature learning, and latent space sampling.
 
 ## Results Preview
 
@@ -61,6 +62,18 @@ Architecture follows the standard DCGAN design:
 
 - Generator: transposed convolution blocks + batch norm + ReLU + final Tanh
 - Discriminator: convolution blocks + batch norm + LeakyReLU + final Sigmoid
+
+## Deep Learning and Neural Network Concepts Highlighted
+
+- Generative modeling: learns the underlying face data distribution and synthesizes new samples.
+- Adversarial learning: generator and discriminator compete in a minimax game to improve realism.
+- Convolutional neural networks: both networks use deep convolutional blocks for hierarchical visual features.
+- Transposed convolutions: generator upsamples low-dimensional latent vectors into full images.
+- Batch normalization: stabilizes training and improves gradient flow in deep networks.
+- Nonlinear activations: ReLU, LeakyReLU, Sigmoid, and Tanh improve expressiveness and output control.
+- Latent space representation: random noise vectors map to meaningful visual variations in generated faces.
+- Optimization dynamics: alternating Adam updates for generator and discriminator balance GAN training.
+- Loss-based monitoring: BCE loss trends for both models help diagnose convergence and training stability.
 
 ## Quick Run
 
